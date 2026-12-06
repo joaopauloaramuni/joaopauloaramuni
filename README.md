@@ -293,13 +293,45 @@ Doutor (2017-2020) e mestre (2014-2015) em <a href="https://www.fumec.br/pos-gra
 
 <table width="100%">
 <tr>
-<td align="center">Países Baixos/Amsterdam</td>
+ <td align="center">Países Baixos/Amsterdam</td>
+ <td align="center">Próximo destino</td>
+ <td align="center">Próximo destino</td>
+ <td align="center">Próximo destino</td>
+ <td align="center">Próximo destino</td>
+ <td align="center">Próximo destino</td>
+ <td align="center">Próximo destino</td>
+ <td align="center">Próximo destino</td>
+ <td align="center">Próximo destino</td>
 </tr>
- 
+
 <tr>
-<td align="center">
- <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/netherlands.png?raw=true"/>
-</td>
+ <td align="center">
+  <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/netherlands.png?raw=true"/>
+ </td>
+ <td align="center">
+  <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/proxima-parada.png?raw=true"/>
+ </td>
+ <td align="center">
+  <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/proxima-parada.png?raw=true"/>
+ </td>
+ <td align="center">
+  <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/proxima-parada.png?raw=true"/>
+ </td>
+ <td align="center">
+  <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/proxima-parada.png?raw=true"/>
+ </td>
+ <td align="center">
+  <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/proxima-parada.png?raw=true"/>
+ </td>
+ <td align="center">
+  <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/proxima-parada.png?raw=true"/>
+ </td>
+ <td align="center">
+  <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/proxima-parada.png?raw=true"/>
+ </td>
+ <td align="center">
+  <img width="75" height="75" src="https://joaopauloaramuni.github.io/image/proxima-parada.png?raw=true"/>
+ </td>
 </tr>
 
 </table>
