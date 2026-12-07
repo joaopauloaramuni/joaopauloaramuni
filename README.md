@@ -293,7 +293,7 @@ Doutor (2017-2020) e mestre (2014-2015) em <a href="https://www.fumec.br/pos-gra
 
 <table width="100%">
 <tr>
- <td align="center">Países Baixos</td>br>Amsterdam</td>
+ <td align="center">Países Baixos</br>Amsterdam</td>
  <td align="center">Próximo destino</td>
  <td align="center">Próximo destino</td>
  <td align="center">Próximo destino</td>
