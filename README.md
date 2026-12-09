@@ -1531,6 +1531,8 @@ Doutor (2017-2020) e mestre (2014-2015) em <a href="https://www.fumec.br/pos-gra
 
 -->
 
+<!--
+
 :watch: Horários 2° Sem 2026:
 
 | ${\color{darkorange}Horário}$ | ${\color{darkorange}Segunda}$ | ${\color{darkorange}Terça}$ | ${\color{darkorange}Quarta}$ | ${\color{darkorange}Quinta}$ | ${\color{darkorange}Sexta}$ |
@@ -1544,6 +1546,22 @@ Doutor (2017-2020) e mestre (2014-2015) em <a href="https://www.fumec.br/pos-gra
 | ${\color{darkorange}17:10-18:50}$ | ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/trabalho-interdisciplinar-aplicacoes-distribuidas" target="_blank">TI:V - Aplicações Distribuídas</a> | ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G1</a> | ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G2</a> | ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G2</a> |--|
 | ${\color{darkorange}19:00-20:40}$ | ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G1</a> | ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/trabalho-interdisciplinar-aplicacoes-distribuidas" target="_blank">TI:V - Aplicações Distribuídas</a> |--|--|--|
 | ${\color{darkorange}20:50-22:30}$ |--| ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G3</a> |--|--|--|
+
+-->
+
+:watch: Horários 1° Sem 2027:
+
+| ${\color{darkorange}Horário}$ | ${\color{darkorange}Segunda}$ | ${\color{darkorange}Terça}$ | ${\color{darkorange}Quarta}$ | ${\color{darkorange}Quinta}$ | ${\color{darkorange}Sexta}$ |
+|-------------|------------|------------|------------|------------|------------|
+| ${\color{darkorange}07:00-08:40}$ | ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G2</a> |--|--|--| ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-de-interfaces-web" target="_blank">CC - Desenvolvimento de Interfaces Web G3</a> |
+| ${\color{darkorange}08:50-10:30}$ |--| ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-de-interfaces-web" target="_blank">CC - Desenvolvimento de Interfaces Web G1</a> |--| ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-de-interfaces-web" target="_blank">CC - Desenvolvimento de Interfaces Web G2</a> | ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-de-interfaces-web" target="_blank">CC - Desenvolvimento de Interfaces Web G2</a> |
+| ${\color{darkorange}10:40-12:20}$ |--| ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G3</a> | ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G3</a> | ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G2</a> | ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-de-interfaces-web" target="_blank">CC - Desenvolvimento de Interfaces Web G1</a> |
+| ${\color{darkorange}13:30-15:10}$ |--|--|--|--| ${\color{olive}(LOURDES)}$ CC - ${\color{cyan}OFICINAS}$ |
+| ${\color{darkorange}15:20-17:00}$ | ${\color{cyan}OFICINAS}$ <a href="https://github.com/joaopauloaramuni/laboratorio-de-desenvolvimento-de-software/tree/main/PROJETOS" target="_blank">SpringBoot</a> | ${\color{coral}TEAMS-AES/CTOs}$ | ${\color{cyan}OFICINAS}$ <a href="https://github.com/joaopauloaramuni/python/tree/main/PROJETOS" target="_blank">DevLabs</a> |--|--|
+| ${\color{darkorange}17:00-18:00}$ |--|--|--|--| ${\color{cyan}OFICINAS}$ <a href="https://github.com/joaopauloaramuni/algoritmos-e-estruturas-de-dados-i/tree/main/PROJETOS" target="_blank">Aulões de AEDSI</a> |
+| ${\color{darkorange}17:10-18:50}$ |--| ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G2</a> |--| ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G3</a> |--|
+| ${\color{darkorange}19:00-20:40}$ |--|--|--|--| ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G3</a> |
+| ${\color{darkorange}20:50-22:30}$ | ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G1</a> | ${\color{violet}(COREU)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G1</a> | ${\color{olive}(LOURDES)}$ <a href="https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web" target="_blank">Desenvolvimento e Integração de Aplicações Web G2</a> |--|--|
 
 -----
 
